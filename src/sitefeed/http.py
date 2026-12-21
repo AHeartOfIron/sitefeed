@@ -19,7 +19,7 @@ import httpx
 
 from . import __version__
 
-DEFAULT_UA = f"sitefeed/{__version__} (+https://github.com/sitefeed; polite feed builder)"
+DEFAULT_UA = f"sitefeed/{__version__} (polite feed builder)"
 
 CHALLENGE_MARKERS = (
     "g-recaptcha", "h-captcha", "hcaptcha", "cf-turnstile", "challenges.cloudflare.com",
